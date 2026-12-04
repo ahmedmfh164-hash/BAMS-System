@@ -1,0 +1,107 @@
+h2 {
+  margin-top: 0;
+  font-size: 29px;
+  font-weight: 550;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+#div-container {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  margin: 10px 0;
+  width: 100%;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.card {
+  height: auto;
+  max-height: 190px;
+  min-height: 160px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 2px 3px 4px #5d5a5a;
+  text-align: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #3b3b3b48;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.card i {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.card .One {
+  color: rgb(15, 3, 184);
+}
+
+.card .Two {
+  color: rgb(15, 143, 3);
+}
+
+.card .Three {
+  color: rgb(201, 108, 2);
+}
+
+.card .Four {
+  color: rgb(172, 5, 19);
+}
+
+.card p {
+  text-align: center;
+  font-weight: 750;
+  font-size: 18px;
+}
+
+#top-navbar {
+  display: flex;
+}
+
+.count {
+  font-size: 23px;
+  padding-top: 10px;
+  font-weight: 700;
+}
+
+@media (min-width: 1090px) {
+
+    #div-container {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 15px;
+        width: 100%;
+    }
+
+    .card {
+        height: 220px;
+        min-height: 220px;
+        max-height: none;
+        padding: 30px 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card i {
+        font-size: 50px;
+        margin-bottom: 15px;
+    }
+
+    .card .count {
+        font-size: 25px;
+    }
+
+    .card p {
+        font-size: 21px;
+    }
+}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>EasyBooking</title>
+
+    <link rel="stylesheet" href="../css/MainPage.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div id="header-container">
+      <aside id="sidebar-container" class="sidebar-cont">
+        <div id="sidebar-header">
+          <h1>
+            <i class="fa-solid fa-calendar-check"></i>
+            EasyBooking
+          </h1>
+        </div>
+
+        <nav id="sidebar">
+          <ul>
+            <li>
+              <a class="active" target="content" href="Dashboard.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+              </a>
+            </li>
+
+            <li>
+              <a target="content" href="Appointments.html">
+                <i class="fa-solid fa-calendar"></i>
+                Appointments
+              </a>
+            </li>
+
+            <li>
+              <a target="content" href="Employees.html">
+                <i class="fa-solid fa-users"></i>
+                Employees
+              </a>
+            </li>
+
+            <li>
+              <a target="content" href="Customers.html">
+                <i class="fa-solid fa-users"></i>
+                Customers
+              </a>
+            </li>
+
+            <li>
+              <a target="content" href="Services.html">
+                <i class="fa-solid fa-star"></i>
+                Services
+              </a>
+            </li>
+
+            <li>
+              <a target="content" href="WorkingHours.html">
+                <i class="fa-solid fa-clock"></i>
+                Working Hours
+              </a>
+            </li>
+
+            <li>
+              <a target="content" href="Settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+              </a>
+            </li>
+
+            <li>
+              <a target="content" href="">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Log Out
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <div id="sidebar-overlay"></div>
+
+      <main id="main-container">
+        <header id="top-navbar">
+          <button class="btn-list" id="sidebar-toggle">
+            <i class="fas fa-bars"></i>
+          </button>
+
+          <input id="search" type="search" placeholder="Search..." />
+
+          <div id="user-info">
+            <img src="../assests/ahmed.jpg" alt="Admin" class="user-image" />
+
+            <span id="user-name">Admin</span>
+          </div>
+
+          <div id="screenWidth"></div>
+
+          <script>
+            const width = document.getElementById("screenWidth");
+
+            function showWidth() {
+              width.textContent = `Width: ${window.innerWidth}px`;
+            }
+
+            showWidth();
+
+            window.addEventListener("resize", showWidth);
+          </script>
+        </header>
+
+        <iframe id="content-frame" name="content" src="Dashboard.html">
+        </iframe>
+      </main>
+    </div>
+
+    <script src="../js/Main.js"></script>
+  </body>
+</html>

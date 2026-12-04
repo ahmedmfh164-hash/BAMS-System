@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace BAMS.Application.DTOs.Requests.Roles
+{
+    public sealed record CreateRoleRequestDto
+    {
+        public string RoleName { get; init; }
+        public string? Description { get; init; }
+
+    }
+}

@@ -1,0 +1,13 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace BAMS.Application.DTOs.Requests.Permissions
+{
+    public sealed record CreatePermissionDto
+    {
+        [Required, StringLength(100)]
+        public string Module { get; set; } = string.Empty;
+
+        [Required, StringLength(50)]
+        public string Action { get; set; } = string.Empty;
+    }
+}

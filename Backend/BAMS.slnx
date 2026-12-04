@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BAMS.API/BAMS.API.csproj" />
+  <Project Path="BAMS.Application/BAMS.Application.csproj" />
+  <Project Path="BAMS.Domain/BAMS.Domain.csproj" />
+  <Project Path="BAMS.Infrastructure/BAMS.Infrastructure.csproj" />
+</Solution>

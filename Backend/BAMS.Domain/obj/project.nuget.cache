@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "XncA4YyaVVI=",
+  "success": true,
+  "projectFilePath": "D:\\Projects\\BAMS\\Backend\\BAMS.Domain\\BAMS.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ahmed\\.nuget\\packages\\bcrypt.net-core\\1.6.0\\bcrypt.net-core.1.6.0.nupkg.sha512"
+  ],
+  "logs": []
+}
