@@ -1,0 +1,27 @@
+name: BAMS CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend-build:
+    name: Build Backend
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Restore Dependencies
+        working-directory: Backend
+        run: dotnet restore BAMS.sln
+
+      - name: Build Solution
+        working-directory: Backend
+        run: dotnet build BAMS.sln --configuration Release --no-restore
